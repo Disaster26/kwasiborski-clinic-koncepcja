@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Fizjoterapia i osteopatia Warszawa Białołęka - Piotr Kwasiborski Clinic</title>
+<meta name="description" content="Piotr Kwasiborski Clinic - fizjoterapia ortopedyczna i sportowa, terapia manualna i osteopatyczna w Warszawie. Szukam przyczyny bólu, nie tylko jego miejsca.">
+<link rel="preload" as="font" type="font/woff2" href="fonts/archivo-rdzen.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/manrope-rdzen.woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-m-900.webp" media="(max-width:760px)" imagesrcset="img/hero-m-600.webp 600w, img/hero-m-900.webp 900w, img/hero-m-1200.webp 1200w, img/hero-m-1600.webp 1600w" imagesizes="100vw">
+<link rel="preload" as="image" href="img/hero-1920.webp" media="(min-width:761px)" imagesrcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w, img/hero-3200.webp 3200w" imagesizes="100vw">
+<style>
+@font-face{font-family:"Archivo";font-weight:400 800;font-display:swap;src:url(fonts/archivo-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2026}
+@font-face{font-family:"Archivo";font-weight:400 800;font-display:swap;src:url(fonts/archivo-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:Manrope;font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--g:#0E2A5A;--g2:#0A1F44;--a:#F0542C;--a2:#D9431D;--t:#14213A;--m:#4A5873;--sz:#F1F4F8;--l:#DCE3EC;--w:1200px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--t);font:17px/1.6 Manrope,system-ui,"Segoe UI",sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Manrope,sans-serif;line-height:1.12;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,48px);font-weight:700;color:var(--g)}
+h3{font-size:21px;font-weight:700}
+p{margin:0 0 1em}
+.wr{max-width:var(--w);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:6px;font:700 16px/1 Manrope,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-a{background:var(--a);color:#fff}
+.btn-a:hover{background:var(--a2)}
+.btn-o{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-o:hover{background:#fff;color:var(--g)}
+.btn-g{background:var(--g);color:#fff}
+.btn-g:hover{background:var(--g2)}
+/* znak: łańcuch ruchu */
+.znak{width:30px;height:34px;flex:none}
+/* nagłówek */
+.top{position:absolute;inset:0 0 auto;z-index:20;color:#fff}
+.top .wr{display:flex;align-items:center;justify-content:space-between;height:76px;max-width:1440px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo b{font:700 18px/1.05 Archivo,sans-serif;display:block}
+.logo small{display:block;font-size:12.5px;opacity:.8;margin-top:3px}
+.menu{display:flex;align-items:center;gap:30px}
+.menu a{text-decoration:none;font-weight:600;font-size:15.5px}
+.menu a:not(.btn):hover{color:#FFC2B1}
+.menu .btn{min-height:44px;padding:0 20px;font-size:15px}
+.burg{display:none;background:none;border:0;color:#fff;width:48px;height:48px;padding:12px;margin-right:-12px;cursor:pointer}
+.burg span{display:block;height:2px;background:currentColor;margin:6px 0;border-radius:2px}
+/* pierwszy ekran */
+.hero{position:relative;min-height:max(640px,100svh);display:flex;align-items:center;color:#fff;background:var(--g2);overflow:hidden}
+.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero picture img{object-position:62% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,31,68,.92) 0%,rgba(10,31,68,.78) 30%,rgba(10,31,68,.15) 58%,rgba(10,31,68,0) 75%)}
+.hero .wr{position:relative;z-index:2;width:100%;max-width:1440px;padding-top:96px;padding-bottom:64px}
+.hero-t{max-width:600px}
+.hero h1{font-size:clamp(40px,5.2vw,72px);font-weight:800}
+.hero .lead{font-size:clamp(18px,1.6vw,21px);line-height:1.5;margin:22px 0 0;max-width:520px;color:#E6ECF5}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero .info{margin-top:30px;font-size:14.5px;color:#C9D4E5;display:flex;flex-wrap:wrap;gap:6px 18px}
+.hero .info span{display:inline-flex;align-items:center;gap:8px}
+.hero .info span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--a)}
+/* sekcje */
+section{padding:clamp(72px,9vw,120px) 0}
+.sz{background:var(--sz)}
+.wst{max-width:720px;margin-bottom:48px}
+.wst p{color:var(--m);font-size:18px;margin-top:18px}
+/* łańcuch ruchu - obszary */
+.lancuch{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:0 28px;position:relative}
+.lancuch::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--g)}
+.lancuch li{position:relative;padding-top:44px}
+.lancuch li::before{content:"";position:absolute;top:0;left:0;width:20px;height:20px;border-radius:50%;background:#fff;border:2px solid var(--g);box-sizing:border-box}
+.lancuch li.bol::before{background:var(--a);border-color:var(--a);box-shadow:0 0 0 6px rgba(240,84,44,.18)}
+.lancuch h3{color:var(--g);margin-bottom:10px}
+.lancuch p{color:var(--m);font-size:16px;margin:0}
+.lancuch-pod{margin-top:48px;padding-top:28px;border-top:1px solid var(--l);display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+.lancuch-pod p{margin:0;max-width:700px;font-size:18px;color:var(--t)}
+/* metody - karty przesuwane */
+.karty{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 72px)/4);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;cursor:grab}
+.karty.drag{cursor:grabbing;scroll-snap-type:none}
+.karta{scroll-snap-align:start;background:#fff;display:flex;flex-direction:column;border-bottom:3px solid var(--g)}
+.karta .f{aspect-ratio:4/3;overflow:hidden;background:var(--sz)}
+.karta .f img{width:100%;height:100%;object-fit:cover;pointer-events:none}
+.karta .tx{padding:24px 22px 26px}
+.karta h3{color:var(--g);margin-bottom:10px}
+.karta p{font-size:16px;color:var(--m);margin:0 0 14px}
+.karta ul{margin:0;padding:0;list-style:none;font-size:15px;color:var(--t)}
+.karta li{padding:7px 0;border-top:1px solid var(--l)}
+.przes{display:none;margin-top:14px;font-size:14px;color:var(--m)}
+/* wizyta */
+.wizyta{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.wizyta .f{position:relative}
+.wizyta .f img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.kroki{list-style:none;margin:32px 0 0;padding:0 0 0 34px;position:relative}
+.kroki::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:var(--g)}
+.kroki li{position:relative;padding-bottom:26px}
+.kroki li:last-child{padding-bottom:0}
+.kroki li::before{content:"";position:absolute;left:-34px;top:4px;width:20px;height:20px;border-radius:50%;background:#fff;border:2px solid var(--g);box-sizing:border-box}
+.kroki li:last-child::before{background:var(--a);border-color:var(--a)}
+.kroki b{display:block;font:700 19px/1.3 Archivo,sans-serif;color:var(--g);margin-bottom:4px}
+.kroki span{color:var(--m);font-size:16px}
+/* o mnie - ciemna */
+.omnie{background:var(--g);color:#E6ECF5}
+.omnie h2{color:#fff}
+.omnie-g{display:grid;grid-template-columns:300px 1fr;gap:64px;align-items:start}
+.portret{position:relative;width:300px}
+.portret img{width:300px;height:375px;object-fit:cover}
+.portret::after{content:"";position:absolute;left:-14px;top:24px;bottom:-14px;width:2px;background:var(--a)}
+.portret figcaption{margin-top:16px;font-size:14px;color:#AFC0DA}
+.omnie .lead{font-size:20px;line-height:1.55;color:#fff;margin:22px 0 28px;max-width:720px}
+.omnie-k{display:grid;grid-template-columns:1fr 1fr;gap:36px;border-top:1px solid rgba(255,255,255,.18);padding-top:28px}
+.omnie-k h3{font-size:17px;color:#fff;margin-bottom:12px}
+.omnie-k ul{list-style:none;margin:0;padding:0;font-size:15.5px}
+.omnie-k li{padding:6px 0 6px 18px;position:relative;color:#D3DCEA}
+.omnie-k li::before{content:"";position:absolute;left:0;top:15px;width:7px;height:7px;border-radius:50%;border:1.5px solid var(--a)}
+/* opinie */
+.opinie{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px)/3);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;cursor:grab}
+.opinie.drag{cursor:grabbing;scroll-snap-type:none}
+.op{scroll-snap-align:start;background:#fff;padding:30px 28px;display:flex;flex-direction:column;justify-content:space-between;border-top:3px solid var(--a);min-height:220px}
+.op q{display:block;font-size:18px;line-height:1.55;color:var(--t);quotes:"„" "”"}
+.op .kto{margin-top:22px;font-size:14.5px;color:var(--m)}
+.op .kto b{color:var(--g)}
+.zrodlo{margin-top:22px;font-size:14px;color:var(--m)}
+.zrodlo a{color:var(--g);font-weight:600}
+/* kontakt */
+.kontakt-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.zapisy{display:grid;gap:14px;margin:28px 0 30px}
+.zap{display:flex;align-items:center;gap:16px;padding:18px 20px;background:var(--sz);text-decoration:none;border-left:3px solid var(--g)}
+.zap svg{width:26px;height:26px;flex:none;color:var(--g)}
+.zap b{display:block;font-size:17px;color:var(--g)}
+.zap span{font-size:14.5px;color:var(--m)}
+a.zap:hover{background:#E6EBF2}
+.mapa{position:relative;aspect-ratio:16/10;background:var(--sz);overflow:hidden}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapa .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--m);font-size:15px}
+.mapa-op{font-size:14px;color:var(--m);margin-top:12px}
+form{background:#fff;border:1px solid var(--l);padding:32px 30px}
+form h3{color:var(--g);font-size:24px;margin-bottom:6px}
+form p.m{color:var(--m);font-size:15px;margin-bottom:22px}
+label{display:block;font-weight:600;font-size:14.5px;margin:0 0 6px;color:var(--t)}
+input,select,textarea{width:100%;font:16px Manrope,sans-serif;padding:13px 14px;border:1.5px solid #C6D0DD;border-radius:5px;background:#fff;color:var(--t);margin-bottom:16px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--g);box-shadow:0 0 0 3px rgba(14,42,90,.12)}
+textarea{min-height:110px;resize:vertical}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+form .btn{width:100%}
+.zgoda{font-size:13px;color:var(--m);margin-top:12px}
+.ok{display:none;margin-top:14px;padding:12px 14px;background:#E9F1FB;color:var(--g);font-size:15px}
+/* stopka */
+footer{background:var(--g2);color:#AFC0DA;padding:48px 0 28px;font-size:14.5px}
+.st-g{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer .logo{color:#fff;margin-bottom:14px}
+footer h4{font:700 15px Archivo,sans-serif;color:#fff;margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{padding:3px 0}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+.st-d{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:22px;font-size:13.5px}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+/* pasek po przewinięciu */
+.pasek{position:fixed;left:0;right:0;top:0;z-index:30;background:rgba(255,255,255,.97);box-shadow:0 1px 0 var(--l);transform:translateY(-100%);transition:transform .25s}
+.pasek.on{transform:none}
+.pasek .wr{display:flex;align-items:center;justify-content:space-between;height:64px;max-width:1440px;color:var(--g)}
+.pasek .menu a:not(.btn){color:var(--t)}
+.pasek .burg{color:var(--g)}
+/* menu mobilne */
+.mob{position:fixed;inset:0;z-index:40;background:var(--g);color:#fff;display:none;flex-direction:column;padding:20px 24px 32px}
+.mob.on{display:flex}
+.mob-h{display:flex;justify-content:space-between;align-items:center;height:56px}
+.mob .x{background:none;border:0;color:#fff;font-size:34px;line-height:1;width:48px;height:48px;cursor:pointer}
+.mob nav{display:flex;flex-direction:column;margin-top:24px}
+.mob nav a{font:700 26px/1.2 Archivo,sans-serif;text-decoration:none;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.mob .btn{margin-top:auto}
+@media (max-width:1100px){
+ .karty{grid-auto-columns:calc((100% - 24px)/2.2)}
+ .lancuch{grid-template-columns:repeat(3,1fr);gap:36px 28px}
+ .lancuch::before{display:none}
+ .lancuch li{padding-top:34px;border-top:2px solid var(--g)}
+ .lancuch li::before{top:-11px}
+}
+@media (max-width:900px){
+ .menu{display:none}.burg{display:block}
+ .wizyta,.kontakt-g{grid-template-columns:1fr;gap:40px}
+ .wizyta .f{order:2}
+ .omnie-g{grid-template-columns:1fr;gap:40px}
+ .opinie{grid-auto-columns:calc((100% - 24px)/1.6)}
+}
+@media (max-width:760px){
+ body{font-size:16px}
+ .wr{padding:0 20px}
+ .top .wr{height:64px}
+ .logo b{font-size:16.5px}
+ .hero{min-height:100svh;align-items:flex-end}
+ .hero picture img{object-position:50% 30%}
+ .hero::after{background:linear-gradient(180deg,rgba(10,31,68,.55) 0%,rgba(10,31,68,.05) 22%,rgba(10,31,68,.35) 42%,rgba(10,31,68,.9) 64%,rgba(10,31,68,.97) 100%)}
+ .hero .wr{padding-top:80px;padding-bottom:28px}
+ .hero h1{font-size:clamp(33px,9.6vw,42px)}
+ .hero .lead{font-size:16.5px;margin-top:14px}
+ .hero .cta{margin-top:24px;gap:10px;flex-direction:column}
+ .hero .cta .btn{width:100%;min-height:50px}
+ .hero .info{margin-top:18px;font-size:13px;gap:4px 14px}
+ .lancuch{grid-template-columns:1fr;gap:0;padding-left:34px}
+ .lancuch::before{display:block;left:9px;right:auto;top:10px;bottom:10px;width:2px;height:auto}
+ .lancuch li{padding:0 0 26px;border:0}
+ .lancuch li::before{left:-34px;top:2px}
+ .lancuch h3{margin-bottom:4px}
+ .karty{grid-auto-columns:84%;margin-right:-20px;padding-right:20px}
+ .przes{display:block}
+ .opinie{grid-auto-columns:86%;margin-right:-20px;padding-right:20px}
+ .omnie-k{grid-template-columns:1fr;gap:24px}
+ .portret,.portret img{width:min(300px,78vw)}
+ .portret img{height:auto;aspect-ratio:4/5}
+ form{padding:26px 20px}
+ .r2{grid-template-columns:1fr}
+ .st-g{grid-template-columns:1fr 1fr}
+ .st-g>div:first-child{grid-column:1/-1}
+}
+@media (max-width:760px) and (max-height:700px){
+ .hero h1{font-size:31px}
+ .hero .lead{font-size:15.5px;line-height:1.45}
+ .hero .cta{margin-top:24px}
+ .hero .info{display:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="znak" viewBox="0 0 30 34"><path d="M5 3v28M5 17L23 5M5 17l18 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="5" cy="3" r="2.6" fill="currentColor"/><circle cx="5" cy="31" r="2.6" fill="currentColor"/><circle cx="23" cy="5" r="2.6" fill="currentColor"/><circle cx="23" cy="29" r="2.6" fill="currentColor"/><circle cx="5" cy="17" r="3.6" fill="#F0542C"/></symbol>
+</svg>
+
+<header class="top">
+ <div class="wr">
+  <a class="logo" href="#"><svg class="znak"><use href="#znak"/></svg><span><b>Piotr Kwasiborski</b><small>Clinic · fizjoterapia i&nbsp;osteopatia</small></span></a>
+  <nav class="menu"><a href="#obszary">Z&nbsp;czym przyjmuję</a><a href="#terapia">Terapia</a><a href="#omnie">O&nbsp;mnie</a><a href="#opinie">Opinie</a><a class="btn btn-a" href="#kontakt">Umów wizytę</a></nav>
+  <button class="burg" aria-label="Otwórz menu"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<div class="pasek" aria-hidden="true">
+ <div class="wr">
+  <a class="logo" href="#"><svg class="znak"><use href="#znak"/></svg><span><b>Piotr Kwasiborski</b><small>Clinic · fizjoterapia i&nbsp;osteopatia</small></span></a>
+  <nav class="menu"><a href="#obszary">Z&nbsp;czym przyjmuję</a><a href="#terapia">Terapia</a><a href="#omnie">O&nbsp;mnie</a><a href="#opinie">Opinie</a><a class="btn btn-a" href="#kontakt">Umów wizytę</a></nav>
+  <button class="burg" aria-label="Otwórz menu"><span></span><span></span><span></span></button>
+ </div>
+</div>
+
+<div class="mob" id="mob">
+ <div class="mob-h"><a class="logo" href="#"><svg class="znak"><use href="#znak"/></svg><span><b>Piotr Kwasiborski</b><small>Clinic</small></span></a><button class="x" aria-label="Zamknij menu">&times;</button></div>
+ <nav><a href="#obszary">Z&nbsp;czym przyjmuję</a><a href="#terapia">Terapia</a><a href="#wizyta">Jak wygląda wizyta</a><a href="#omnie">O&nbsp;mnie</a><a href="#opinie">Opinie</a><a href="#kontakt">Kontakt</a></nav>
+ <a class="btn btn-a" href="#kontakt">Umów wizytę</a>
+</div>
+
+<main>
+<section class="hero" style="padding:0">
+ <picture>
+  <source media="(max-width:760px)" srcset="img/hero-m-600.webp 600w, img/hero-m-900.webp 900w, img/hero-m-1200.webp 1200w, img/hero-m-1600.webp 1600w" sizes="100vw">
+  <img src="img/hero-1920.webp" srcset="img/hero-1280.webp 1280w, img/hero-1920.webp 1920w, img/hero-2560.webp 2560w, img/hero-3200.webp 3200w" sizes="100vw" width="3200" height="2133" alt="Fizjoterapeuta bada staw barkowy pacjentki" fetchpriority="high">
+ </picture>
+ <div class="wr">
+  <div class="hero-t">
+   <h1>Fizjoterapia i&nbsp;osteopatia w&nbsp;Warszawie</h1>
+   <p class="lead">Ból pokazuje miejsce, ale jego przyczyna bywa gdzie indziej. Szukam jej w&nbsp;całym ciele: terapia manualna, fizjoterapia ortopedyczna i&nbsp;sportowa, ćwiczenia do&nbsp;domu.</p>
+   <div class="cta"><a class="btn btn-a" href="#kontakt">Umów wizytę</a><a class="btn btn-o" href="#terapia">Zobacz, jak pracuję</a></div>
+   <p class="info"><span>mgr fizjoterapii, PWZFz 76767</span><span>Warszawa, Białołęka</span></p>
+  </div>
+ </div>
+</section>
+
+<section id="obszary">
+ <div class="wr">
+  <div class="wst">
+   <h2>Z&nbsp;czym przychodzą pacjenci</h2>
+   <p>Kolano, biodro, kręgosłup i&nbsp;bark pracują jak jeden łańcuch. Kiedy jedno ogniwo przestaje działać, boli często inne. Dlatego na&nbsp;pierwszej wizycie oglądam całość, a&nbsp;nie tylko miejsce, które boli.</p>
+  </div>
+  <ol class="lancuch">
+   <li><h3>Kręgosłup</h3><p>Ból pleców i&nbsp;szyi, dyskopatia, sztywność po&nbsp;całym dniu przy biurku.</p></li>
+   <li class="bol"><h3>Bark</h3><p>Ból przy unoszeniu ręki, ograniczony ruch, przeciążenia z&nbsp;treningu i&nbsp;pracy.</p></li>
+   <li><h3>Biodro i&nbsp;kolano</h3><p>Ból przy chodzeniu i&nbsp;bieganiu, urazy więzadeł, powrót do&nbsp;ruchu po&nbsp;kontuzji.</p></li>
+   <li><h3>Stopa i&nbsp;kostka</h3><p>Skręcenia, przeciążenia, ból pięty i&nbsp;ścięgna Achillesa.</p></li>
+   <li><h3>Dłoń i&nbsp;łokieć</h3><p>Przeciążenia nadgarstka i&nbsp;łokcia, rehabilitacja dłoni po&nbsp;urazach.</p></li>
+  </ol>
+  <div class="lancuch-pod">
+   <p>Pracuję ze&nbsp;sportowcami, bo od&nbsp;lat jestem związany z&nbsp;piłką nożną. Ale równie często pomagam przy codziennych dolegliwościach: plecach po&nbsp;pracy przy komputerze czy kolanie, które boli na&nbsp;schodach.</p>
+   <a class="btn btn-g" href="#kontakt">Umów pierwszą wizytę</a>
+  </div>
+ </div>
+</section>
+
+<section class="sz" id="terapia">
+ <div class="wr">
+  <div class="wst">
+   <h2>Jak pracuję</h2>
+   <p>Metodę dobieram do&nbsp;problemu, nie odwrotnie. Najczęściej łączę terapię ręczną z&nbsp;ćwiczeniami, które pacjent robi potem sam w&nbsp;domu.</p>
+  </div>
+  <div class="karty" data-drag>
+   <article class="karta">
+    <div class="f"><img src="img/osteopatia-600.webp" srcset="img/osteopatia-600.webp 600w, img/osteopatia-1000.webp 1000w" sizes="(max-width:760px) 84vw, (max-width:1100px) 45vw, 290px" width="1000" height="667" alt="Terapia manualna odcinka lędźwiowego" loading="lazy"></div>
+    <div class="tx"><h3>Terapia manualna i&nbsp;osteopatyczna</h3><p>Praca rękami na&nbsp;stawach, kręgosłupie i&nbsp;tkankach, z&nbsp;patrzeniem na&nbsp;całe ciało, a&nbsp;nie jeden punkt.</p>
+     <ul><li>terapia stawów i&nbsp;kręgosłupa</li><li>dyskopatia i&nbsp;ból korzeniowy</li><li>podejście osteopatyczne w&nbsp;sporcie</li></ul></div>
+   </article>
+   <article class="karta">
+    <div class="f"><img src="img/kolano-600.webp" srcset="img/kolano-600.webp 600w, img/kolano-1000.webp 1000w" sizes="(max-width:760px) 84vw, (max-width:1100px) 45vw, 290px" width="1000" height="667" alt="Badanie stawu kolanowego" loading="lazy"></div>
+    <div class="tx"><h3>Fizjoterapia ortopedyczna i&nbsp;sportowa</h3><p>Po urazach, skręceniach i&nbsp;operacjach, z&nbsp;planem powrotu do&nbsp;treningu albo pracy.</p>
+     <ul><li>urazy ortopedyczne</li><li>przeciążenia u&nbsp;biegaczy i&nbsp;piłkarzy</li><li>powrót do&nbsp;sportu po&nbsp;kontuzji</li></ul></div>
+   </article>
+   <article class="karta">
+    <div class="f"><img src="img/tkanki-600.webp" srcset="img/tkanki-600.webp 600w, img/tkanki-1000.webp 1000w" sizes="(max-width:760px) 84vw, (max-width:1100px) 45vw, 290px" width="1000" height="1500" alt="Masaż tkanek głębokich pleców" loading="lazy"></div>
+    <div class="tx"><h3>Tkanki miękkie</h3><p>Rozluźnienie napiętych mięśni i&nbsp;powięzi tam, gdzie ból trzyma od&nbsp;tygodni.</p>
+     <ul><li>masaż tkanek głębokich</li><li>terapia punktów spustowych</li><li>igłoterapia sucha i&nbsp;pinoterapia</li></ul></div>
+   </article>
+   <article class="karta">
+    <div class="f"><img src="img/ruch-600.webp" srcset="img/ruch-600.webp 600w, img/ruch-1000.webp 1000w" sizes="(max-width:760px) 84vw, (max-width:1100px) 45vw, 290px" width="1000" height="667" alt="Ćwiczenia ruchowe z fizjoterapeutą" loading="lazy"></div>
+    <div class="tx"><h3>Ruch i&nbsp;ćwiczenia</h3><p>Ćwiczenia dobrane na&nbsp;wizycie, żeby efekt został na&nbsp;dłużej i&nbsp;ból nie wracał.</p>
+     <ul><li>metoda PNF</li><li>ćwiczenia korekcyjne i&nbsp;wzmacniające</li><li>plan ćwiczeń do&nbsp;domu</li></ul></div>
+   </article>
+  </div>
+  <p class="przes">Przesuń palcem, żeby zobaczyć kolejne.</p>
+ </div>
+</section>
+
+<section id="wizyta">
+ <div class="wr wizyta">
+  <div class="f"><img src="img/biodro-1000.webp" srcset="img/biodro-600.webp 600w, img/biodro-1000.webp 1000w, img/biodro-1400.webp 1400w" sizes="(max-width:900px) 92vw, 560px" width="1000" height="1499" alt="Fizjoterapeuta koryguje ustawienie biodra podczas ćwiczenia" loading="lazy"></div>
+  <div>
+   <h2>Jak wygląda wizyta</h2>
+   <p style="color:var(--m);font-size:18px;margin-top:18px">Na pierwszą wizytę warto wziąć wyniki badań (RTG, rezonans, USG), jeśli je Pan lub Pani ma, i&nbsp;wygodny strój.</p>
+   <ol class="kroki">
+    <li><b>Rozmowa i&nbsp;badanie</b><span>Pytam, kiedy i&nbsp;przy czym boli. Sprawdzam ruch, postawę i&nbsp;sąsiednie stawy, żeby znaleźć źródło problemu.</span></li>
+    <li><b>Terapia</b><span>Terapia manualna, praca na&nbsp;tkankach miękkich albo igłoterapia, zależnie od&nbsp;tego, co wyszło w&nbsp;badaniu.</span></li>
+    <li><b>Ćwiczenia i&nbsp;plan</b><span>Pokazuję ćwiczenia do&nbsp;domu i&nbsp;mówię wprost, ilu wizyt się spodziewać.</span></li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+<section class="omnie" id="omnie">
+ <div class="wr omnie-g">
+  <figure class="portret" style="margin:0"><img src="img/piotr-600.webp" srcset="img/piotr-400.webp 400w, img/piotr-600.webp 600w" sizes="300px" width="600" height="750" alt="mgr Piotr Kwasiborski, fizjoterapeuta" loading="lazy"><figcaption>mgr Piotr Kwasiborski, fizjoterapeuta</figcaption></figure>
+  <div>
+   <h2>Piotr Kwasiborski</h2>
+   <p class="lead">Jestem magistrem fizjoterapii, kształcę się w&nbsp;osteopatii i&nbsp;w&nbsp;zaawansowanym, sześcioletnim szkoleniu u&nbsp;osteopaty Rafała Wysockiego. Od lat jestem związany z&nbsp;piłką nożną, stąd fizjoterapia sportowa i&nbsp;ortopedyczna. Pracuję jednak nie tylko ze&nbsp;sportowcami.</p>
+   <div class="omnie-k">
+    <div><h3>Wykształcenie i&nbsp;doświadczenie</h3><ul>
+     <li>Społeczna Akademia Nauk w&nbsp;Warszawie, fizjoterapia (2017-2022)</li>
+     <li>Warszawska Akademia Medycyny Osteopatycznej, dawniej FICO (2022-2026)</li>
+     <li>Centrum Medycyny Holistycznej, MoveArt, RehMedica, Miejski Ośrodek Rehabilitacji w&nbsp;Warszawie</li>
+     <li>Artykuł „Holistyczne podejście do&nbsp;terapii pacjentów”, Natura&amp;Zdrowie</li></ul></div>
+    <div><h3>Wybrane szkolenia</h3><ul>
+     <li>Manual therapy applied to sport, osteopathic approach</li>
+     <li>PNF poziom 1 i&nbsp;2 (IPNFA)</li>
+     <li>Igłoterapia sucha, moduł I&nbsp;i&nbsp;II; pinoterapia</li>
+     <li>Fizjoterapia w&nbsp;urazach ortopedycznych</li>
+     <li>Masaż tkanek głębokich, punkty spustowe</li>
+     <li>Fizjologia dysku i&nbsp;postępowanie w&nbsp;dyskopatii</li></ul></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sz" id="opinie">
+ <div class="wr">
+  <div class="wst"><h2>Co mówią pacjenci</h2></div>
+  <div class="opinie" data-drag>
+   <figure class="op" style="margin:0"><q>Piotr jest znakomitym fachowcem, chodzę tylko do&nbsp;niego i&nbsp;polecam.</q><figcaption class="kto"><b>Marcin</b>, 23.10.2026</figcaption></figure>
+   <figure class="op" style="margin:0"><q>Gorąco polecam pana Piotra- pełen profesjonalizm,ogromna wiedza i&nbsp;niesamowita skuteczność terapii która przynosi ulgę w&nbsp;bólu.</q><figcaption class="kto"><b>Anna</b>, 14.10.2026</figcaption></figure>
+   <figure class="op" style="margin:0"><q>Polecam Pana Piotra - bywałem u&nbsp;innych fizjoterapeutów i&nbsp;żaden nie był w&nbsp;stanie mi pomoc na&nbsp;tyle jak Pan Piotr.</q><figcaption class="kto"><b>Oktawian</b>, 3.10.2026</figcaption></figure>
+   <figure class="op" style="margin:0"><q>Pan Piotr doskonale wie jak zmniejszyć napięcie mięśniowe,masaż wykonany profesjonalnie,dużo podpowiedzi jak sobie radzić w&nbsp;domu.</q><figcaption class="kto"><b>Monika</b>, 10.10.2026</figcaption></figure>
+   <figure class="op" style="margin:0"><q>Bardzo miła atmosfera i&nbsp;kompetentny specjalista. Polecam!</q><figcaption class="kto"><b>Kinga</b>, 8.05.2026</figcaption></figure>
+   <figure class="op" style="margin:0"><q>Cudowny specjalista z&nbsp;ogromną wiedzą i&nbsp;indywidualnym podejściem do&nbsp;pacjenta</q><figcaption class="kto"><b>Małgosia</b>, 21.06.2026</figcaption></figure>
+  </div>
+  <p class="zrodlo">Opinie pacjentów z&nbsp;Booksy, wizyty u&nbsp;mgr. Piotra Kwasiborskiego w&nbsp;Manus FizjoMedic, cytowane bez zmian. <a href="https://booksy.com/pl-pl/229851_manus-fizjomedic_fizjoterapia_3_warszawa/staffer/739077" rel="noopener" target="_blank">Zobacz wszystkie w&nbsp;Booksy</a></p>
+ </div>
+</section>
+
+<section id="kontakt">
+ <div class="wr kontakt-g">
+  <div>
+   <h2>Umów wizytę</h2>
+   <p style="color:var(--m);font-size:18px;margin-top:18px">Najszybciej przez rezerwację online. Można też zostawić wiadomość, oddzwonię i&nbsp;wspólnie wybierzemy termin.</p>
+   <div class="zapisy">
+    <a class="zap" href="https://booksy.com/pl-pl/229851_manus-fizjomedic_fizjoterapia_3_warszawa/staffer/739077" rel="noopener" target="_blank"><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="20" height="18" rx="2"/><path d="M3 10h20M8 3v4M18 3v4"/><circle cx="13" cy="16" r="2.4" fill="#F0542C" stroke="none"/></svg><div><b>Rezerwacja online</b><span>wolne terminy w&nbsp;Booksy</span></div></a>
+    <div class="zap"><svg viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h4l2 6-3 2a13 13 0 0 0 6 6l2-3 6 2v4a2 2 0 0 1-2 2A19 19 0 0 1 4 5a2 2 0 0 1 2-2z"/></svg><div><b>Telefon</b><span>tu będzie numer do&nbsp;gabinetu, klikalny na&nbsp;telefonie</span></div></div>
+   </div>
+   <div class="mapa" data-mapa><div class="ph">Mapa dojazdu</div></div>
+   <p class="mapa-op">Warszawa, Białołęka. Dokładny adres gabinetu i&nbsp;godziny przyjęć uzupełnimy.</p>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block'">
+   <h3>Zostaw wiadomość</h3>
+   <p class="m">Napisz w&nbsp;dwóch zdaniach, co boli i&nbsp;od&nbsp;kiedy. Odpowiem z&nbsp;propozycją terminu.</p>
+   <div class="r2"><div><label for="i">Imię</label><input id="i" autocomplete="given-name" required></div><div><label for="t">Telefon</label><input id="t" type="tel" autocomplete="tel" required></div></div>
+   <label for="p">Z&nbsp;czym się zgłaszasz</label>
+   <select id="p"><option>Ból kręgosłupa</option><option>Bark</option><option>Biodro lub kolano</option><option>Stopa lub kostka</option><option>Uraz sportowy</option><option>Inne</option></select>
+   <label for="o">Krótki opis</label>
+   <textarea id="o"></textarea>
+   <button class="btn btn-a" type="submit">Wyślij wiadomość</button>
+   <p class="zgoda">Wysyłając formularz, zgadzasz się na&nbsp;kontakt w&nbsp;sprawie wizyty.</p>
+   <p class="ok">To podgląd strony, formularz nie wysyła jeszcze wiadomości.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wr">
+  <div class="st-g">
+   <div><a class="logo" href="#"><svg class="znak"><use href="#znak"/></svg><span><b>Piotr Kwasiborski</b><small>Clinic · fizjoterapia i&nbsp;osteopatia</small></span></a><p style="margin:0;max-width:340px">Fizjoterapia ortopedyczna i&nbsp;sportowa, terapia manualna i&nbsp;osteopatyczna w&nbsp;Warszawie.</p></div>
+   <div><h4>Na stronie</h4><ul><li><a href="#obszary">Z&nbsp;czym przyjmuję</a></li><li><a href="#terapia">Terapia</a></li><li><a href="#omnie">O&nbsp;mnie</a></li><li><a href="#opinie">Opinie</a></li></ul></div>
+   <div><h4>Kontakt</h4><ul><li>Warszawa, Białołęka</li><li><a href="https://booksy.com/pl-pl/229851_manus-fizjomedic_fizjoterapia_3_warszawa/staffer/739077" rel="noopener" target="_blank">Rezerwacja w&nbsp;Booksy</a></li><li>NIP 524-308-34-25</li></ul></div>
+  </div>
+  <div class="st-d">
+   <span>&copy; 2026 Piotr Kwasiborski Clinic · Polityka prywatności · Zdjęcia poglądowe: Unsplash</span>
+   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=piotr-kwasiborski-clinic&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+  </div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var mob=document.getElementById('mob');
+ document.querySelectorAll('.burg').forEach(function(b){b.addEventListener('click',function(){mob.classList.add('on')})});
+ mob.querySelector('.x').addEventListener('click',function(){mob.classList.remove('on')});
+ mob.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mob.classList.remove('on')})});
+ var pasek=document.querySelector('.pasek'),hero=document.querySelector('.hero');
+ function sp(){pasek.classList.toggle('on',window.scrollY>hero.offsetHeight-80)}
+ window.addEventListener('scroll',sp,{passive:true});sp();
+ document.querySelectorAll('[data-drag]').forEach(function(el){
+  var d=false,x=0,s=0,m=false;
+  el.addEventListener('mousedown',function(e){d=true;m=false;x=e.pageX;s=el.scrollLeft;el.classList.add('drag');e.preventDefault()});
+  window.addEventListener('mouseup',function(){if(d){d=false;el.classList.remove('drag')}});
+  window.addEventListener('mousemove',function(e){if(!d)return;var dx=e.pageX-x;if(Math.abs(dx)>4)m=true;el.scrollLeft=s-dx});
+  el.addEventListener('click',function(e){if(m){e.preventDefault();e.stopPropagation()}},true);
+ });
+ var mp=document.querySelector('[data-mapa]');
+ if('IntersectionObserver' in window){new IntersectionObserver(function(en,o){if(en[0].isIntersecting){o.disconnect();var f=document.createElement('iframe');f.loading='lazy';f.title='Mapa: Białołęka, Warszawa';f.referrerPolicy='no-referrer-when-downgrade';f.src='https://www.google.com/maps?q=Bia%C5%82o%C5%82%C4%99ka,+Warszawa&z=13&output=embed';mp.appendChild(f)}},{rootMargin:'300px'}).observe(mp)}
+})();
+</script>
+</body>
+</html>
